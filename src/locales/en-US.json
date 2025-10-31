@@ -13,6 +13,7 @@
     "Counter": "🍍 Persistent State",
     "KeepAlive": "♻️ Page Cache",
     "ScrollCache": "📍 Scroll Cache",
+    "HorizontalScroll": "↔️ Horizontal Scroll",
     "Login": "🧑‍💻 Login",
     "Register": "🧑‍💻 Register",
     "ForgotPassword": "❓ Forgot Password",

@@ -23,6 +23,7 @@ declare module 'vue-router/auto-routes' {
     'Charts': RouteRecordInfo<'Charts', '/charts', Record<never, never>, Record<never, never>>,
     'Counter': RouteRecordInfo<'Counter', '/counter', Record<never, never>, Record<never, never>>,
     'ForgotPassword': RouteRecordInfo<'ForgotPassword', '/forgot-password', Record<never, never>, Record<never, never>>,
+    'HorizontalScroll': RouteRecordInfo<'HorizontalScroll', '/horizontal-scroll', Record<never, never>, Record<never, never>>,
     'KeepAlive': RouteRecordInfo<'KeepAlive', '/keepalive', Record<never, never>, Record<never, never>>,
     'Login': RouteRecordInfo<'Login', '/login', Record<never, never>, Record<never, never>>,
     'Mock': RouteRecordInfo<'Mock', '/mock', Record<never, never>, Record<never, never>>,
@@ -62,6 +63,10 @@ declare module 'vue-router/auto-routes' {
     }
     'src/pages/forgot-password/index.vue': {
       routes: 'ForgotPassword'
+      views: never
+    }
+    'src/pages/horizontal-scroll/index.vue': {
+      routes: 'HorizontalScroll'
       views: never
     }
     'src/pages/keepalive/index.vue': {
