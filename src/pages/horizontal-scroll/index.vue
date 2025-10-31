@@ -4,12 +4,26 @@ const items = ref(Array.from({ length: 12 }, (_, i) => ({
   title: `Item ${i + 1}`,
   color: `hsl(${(i * 30) % 360}, 70%, 60%)`,
 })))
+
+const scrollContainerRef = ref<HTMLDivElement>()
+const scrollLeft = ref(0)
+onBeforeRouteLeave(() => {
+  if (scrollContainerRef.value) {
+    scrollLeft.value = scrollContainerRef.value.scrollLeft
+  }
+})
+
+onActivated(() => {
+  if (scrollContainerRef.value) {
+    scrollContainerRef.value.scrollLeft = scrollLeft.value
+  }
+})
 </script>
 
 <template>
   <div class="horizontal-scroll-page">
     <div class="page-content">
-      <div class="scroll-container">
+      <div ref="scrollContainerRef" class="scroll-container">
         <div
           v-for="item in items"
           :key="item.id"

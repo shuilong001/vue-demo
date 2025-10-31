@@ -3,6 +3,13 @@ import type { PickerColumn } from 'vant'
 import { languageColumns, locale } from '@/utils/i18n'
 import HorizontalScroll from '@/pages/horizontal-scroll/index.vue'
 
+defineOptions({
+  name: 'Home',
+  meta: {
+    keepAlive: true,
+  },
+})
+
 const { t } = useI18n()
 
 // const checked = computed({
@@ -52,6 +59,9 @@ function onLanguageConfirm(event: { selectedOptions: PickerColumn }) {
 
 <route lang="json5">
 {
-  name: 'Home'
+  name: 'Home',
+  meta: {
+    keepAlive: true,
+  },
 }
 </route>
